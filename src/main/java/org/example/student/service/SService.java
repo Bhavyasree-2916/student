@@ -27,4 +27,9 @@ public class SService {
     {
         return repo.findAll();
     }
+
+    public SEntity getRoll(int rollno)
+    {
+        return repo.findByRollno(rollno);
+    }
 }
